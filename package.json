@@ -1,0 +1,40 @@
+{
+  "name": "wispy-cli",
+  "version": "0.3.2",
+  "description": "🌿 Wispy — AI workspace assistant with multi-agent orchestration",
+  "license": "Apache-2.0",
+  "author": "Minseo & Poropo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mindsurf0176-ui/poropo-workspace"
+  },
+  "keywords": [
+    "ai",
+    "assistant",
+    "cli",
+    "agent",
+    "orchestration",
+    "workstream",
+    "llm",
+    "gemini",
+    "claude",
+    "openai"
+  ],
+  "type": "module",
+  "bin": {
+    "wispy": "./bin/wispy.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "postinstall": "node scripts/postinstall.mjs",
+    "test": "node --test test/basic.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
